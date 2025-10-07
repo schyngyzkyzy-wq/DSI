@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.contayner{
+    display: flex;
+    /* margin-top: 40px; */
+    gap: 100px;
+    margin-top: 20px;
+    background-color: aliceblue;
+
+    a{
+        text-decoration: none;
+        color: rgba(31, 46, 53, 0.8);
+margin-top: 20px;
+        font-size: 300;
+}
+}
+.book{
+    display: flex;
+    gap: 80px;
+    
+
+}
+.look{
+display: flex;
+gap: 50px;
+
+    img{
+    height: 18px;
+        margin-top: 20px;
+    }
+}
+.lili{
+
+display: flex;
+gap: 20px;
+img{
+    width: 18px;
+}
+}
+.container1{
+    /* background-color: rgb(239, 242, 244); */
+    display: flex;
+    gap: 100px;
+    padding: 60px;
+     img{
+    
+        width:400px;
+        margin-top: 10px;
+    }
+
+}
+.book2{
+width: 350px;
+line-height: 1.5;
+    
+}
+ h1:nth-child(2){
+    color: crimson;
+    
+}
+   p{
+    margin-top: 10px;
+   }
+   button{
+    padding: 10px;
+    width: 150px;
+    margin-top: 20px;
+    background-color: crimson;
+    border: none;
+    border-radius: 5px;
+    color: white;
+   }
+
+.container3{
+    display: flex;
+    background-color: rgb(232, 228, 224);
+    gap: 50px;
+    padding: 40px;
+span{
+    color: brown;
+}
+}
+.classs{
+margin-top: 30px;
+    width: 500px;
+    p{
+        margin-top: 20px;
+        line-height: 1.5;
+        color:  rgba(48, 68, 78, 1);
+;
+    }
+}
+.mee{
+    img{
+        width: 350px;
+    }
+}
+.llete{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.container4{
+    margin-top: 50px;
+    
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+}
+.elza{
+    width: 300px;
+display: grid;
+/* grid-template-columns: 1fr 1fr 1fr; */
+gap: 5px;
+margin-top: 30px;
+p{
+    color: rgba(48, 68, 78, 1);
+;
+}
+
+img{
+    height:80px;
+    width: 80px;
+margin-top: 20px;
+}
+}
+h2{
+    text-align: center;
+}
+span{
+    color: brown;
+    margin-top: 10px;
+}
+.good{
+    display: flex;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 50px;
+    
+}
+.help{
+   line-height: 1.5;
+  width: 300px;  
+  h4{
+    margin-top: 30px;
+  }
+  section{
+    margin-top: 10px;
+    color:rgba(48, 68, 78, 1);
+  }
+  header{
+    color: rgba(48, 68, 78, 1);
+;
+  }
+}
+.footer{
+    background-color: crimson;
+    color: white;
+    padding: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
